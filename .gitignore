@@ -1,0 +1,8 @@
+# downloaded reels, frames, transcripts (other people's videos; large)
+media/
+# Instagram login: never commit
+.env
+.secrets/
+# local tooling
+.claude/
+__pycache__/

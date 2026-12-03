@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canada Winter Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>.leaflet-image-layer,.leaflet-layer,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-pane,.leaflet-pane>canvas,.leaflet-pane>svg,.leaflet-tile,.leaflet-tile-container,.leaflet-zoom-box{position:absolute;left:0;top:0}.leaflet-container{overflow:hidden}.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-tile{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-user-drag:none}.leaflet-tile::selection{background:0 0}.leaflet-safari .leaflet-tile{image-rendering:-webkit-optimize-contrast}.leaflet-safari .leaflet-tile-container{width:1600px;height:1600px;-webkit-transform-origin:0 0}.leaflet-marker-icon,.leaflet-marker-shadow{display:block}.leaflet-container .leaflet-overlay-pane svg{max-width:none!important;max-height:none!important}.leaflet-container .leaflet-marker-pane img,.leaflet-container .leaflet-shadow-pane img,.leaflet-container .leaflet-tile,.leaflet-container .leaflet-tile-pane img,.leaflet-container img.leaflet-image-layer{max-width:none!important;max-height:none!important;width:auto;padding:0}.leaflet-container img.leaflet-tile{mix-blend-mode:plus-lighter}.leaflet-container.leaflet-touch-zoom{-ms-touch-action:pan-x pan-y;touch-action:pan-x pan-y}.leaflet-container.leaflet-touch-drag{-ms-touch-action:pinch-zoom;touch-action:none;touch-action:pinch-zoom}.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom{-ms-touch-action:none;touch-action:none}.leaflet-container{-webkit-tap-highlight-color:transparent}.leaflet-container a{-webkit-tap-highlight-color:rgba(51,181,229,.4)}.leaflet-tile{filter:inherit;visibility:hidden}.leaflet-tile-loaded{visibility:inherit}.leaflet-zoom-box{width:0;height:0;-moz-box-sizing:border-box;box-sizing:border-box;z-index:800}.leaflet-overlay-pane svg{-moz-user-select:none}.leaflet-pane{z-index:400}.leaflet-tile-pane{z-index:200}.leaflet-overlay-pane{z-index:400}.leaflet-shadow-pane{z-index:500}.leaflet-marker-pane{z-index:600}.leaflet-tooltip-pane{z-index:650}.leaflet-popup-pane{z-index:700}.leaflet-map-pane canvas{z-index:100}.leaflet-map-pane svg{z-index:200}.leaflet-vml-shape{width:1px;height:1px}.lvml{behavior:url(#default#VML);display:inline-block;position:absolute}.leaflet-control{position:relative;z-index:800;pointer-events:visiblePainted;pointer-events:auto}.leaflet-bottom,.leaflet-top{position:absolute;z-index:1000;pointer-events:none}.leaflet-top{top:0}.leaflet-right{right:0}.leaflet-bottom{bottom:0}.leaflet-left{left:0}.leaflet-control{float:left;clear:both}.leaflet-right .leaflet-control{float:right}.leaflet-top .leaflet-control{margin-top:10px}.leaflet-bottom .leaflet-control{margin-bottom:10px}.leaflet-left .leaflet-control{margin-left:10px}.leaflet-right .leaflet-control{margin-right:10px}.leaflet-fade-anim .leaflet-popup{opacity:0;-webkit-transition:opacity .2s linear;-moz-transition:opacity .2s linear;transition:opacity .2s linear}.leaflet-fade-anim .leaflet-map-pane .leaflet-popup{opacity:1}.leaflet-zoom-animated{-webkit-transform-origin:0 0;-ms-transform-origin:0 0;transform-origin:0 0}svg.leaflet-zoom-animated{will-change:transform}.leaflet-zoom-anim .leaflet-zoom-animated{-webkit-transition:-webkit-transform .25s cubic-bezier(0,0,.25,1);-moz-transition:-moz-transform .25s cubic-bezier(0,0,.25,1);transition:transform .25s cubic-bezier(0,0,.25,1)}.leaflet-pan-anim .leaflet-tile,.leaflet-zoom-anim .leaflet-tile{-webkit-transition:none;-moz-transition:none;transition:none}.leaflet-zoom-anim .leaflet-zoom-hide{visibility:hidden}.leaflet-interactive{cursor:pointer}.leaflet-grab{cursor:-webkit-grab;cursor:-moz-grab;cursor:grab}.leaflet-crosshair,.leaflet-crosshair .leaflet-interactive{cursor:crosshair}.leaflet-control,.leaflet-popup-pane{cursor:auto}.leaflet-dragging .leaflet-grab,.leaflet-dragging .leaflet-grab .leaflet-interactive,.leaflet-dragging .leaflet-marker-draggable{cursor:move;cursor:-webkit-grabbing;cursor:-moz-grabbing;cursor:grabbing}.leaflet-image-layer,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-pane>svg path,.leaflet-tile-container{pointer-events:none}.leaflet-image-layer.leaflet-interactive,.leaflet-marker-icon.leaflet-interactive,.leaflet-pane>svg path.leaflet-interactive,svg.leaflet-image-layer.leaflet-interactive path{pointer-events:visiblePainted;pointer-events:auto}.leaflet-container{background:#ddd;outline-offset:1px}.leaflet-container a{color:#0078a8}.leaflet-zoom-box{border:2px dotted #38f;background:rgba(255,255,255,.5)}.leaflet-container{font-family:"Helvetica Neue",Arial,Helvetica,sans-serif;font-size:12px;font-size:.75rem;line-height:1.5}.leaflet-bar{box-shadow:0 1px 5px rgba(0,0,0,.65);border-radius:4px}.leaflet-bar a{background-color:#fff;border-bottom:1px solid #ccc;width:26px;height:26px;line-height:26px;display:block;text-align:center;text-decoration:none;color:#000}.leaflet-bar a,.leaflet-control-layers-toggle{background-position:50% 50%;background-repeat:no-repeat;display:block}.leaflet-bar a:focus,.leaflet-bar a:hover{background-color:#f4f4f4}.leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px;border-bottom:none}.leaflet-bar a.leaflet-disabled{cursor:default;background-color:#f4f4f4;color:#bbb}.leaflet-touch .leaflet-bar a{width:30px;height:30px;line-height:30px}.leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:2px;border-top-right-radius:2px}.leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:2px;border-bottom-right-radius:2px}.leaflet-control-zoom-in,.leaflet-control-zoom-out{font:bold 18px 'Lucida Console',Monaco,monospace;text-indent:1px}.leaflet-touch .leaflet-control-zoom-in,.leaflet-touch .leaflet-control-zoom-out{font-size:22px}.leaflet-control-layers{box-shadow:0 1px 5px rgba(0,0,0,.4);background:#fff;border-radius:5px}.leaflet-control-layers-toggle{background-image:url(images/layers.png);width:36px;height:36px}.leaflet-retina .leaflet-control-layers-toggle{background-image:url(images/layers-2x.png);background-size:26px 26px}.leaflet-touch .leaflet-control-layers-toggle{width:44px;height:44px}.leaflet-control-layers .leaflet-control-layers-list,.leaflet-control-layers-expanded .leaflet-control-layers-toggle{display:none}.leaflet-control-layers-expanded .leaflet-control-layers-list{display:block;position:relative}.leaflet-control-layers-expanded{padding:6px 10px 6px 6px;color:#333;background:#fff}.leaflet-control-layers-scrollbar{overflow-y:scroll;overflow-x:hidden;padding-right:5px}.leaflet-control-layers-selector{margin-top:2px;position:relative;top:1px}.leaflet-control-layers label{display:block;font-size:13px;font-size:1.08333em}.leaflet-control-layers-separator{height:0;border-top:1px solid #ddd;margin:5px -10px 5px -6px}.leaflet-default-icon-path{background-image:url(images/marker-icon.png)}.leaflet-container .leaflet-control-attribution{background:#fff;background:rgba(255,255,255,.8);margin:0}.leaflet-control-attribution,.leaflet-control-scale-line{padding:0 5px;color:#333;line-height:1.4}.leaflet-control-attribution a{text-decoration:none}.leaflet-control-attribution a:focus,.leaflet-control-attribution a:hover{text-decoration:underline}.leaflet-attribution-flag{display:inline!important;vertical-align:baseline!important;width:1em;height:.6669em}.leaflet-left .leaflet-control-scale{margin-left:5px}.leaflet-bottom .leaflet-control-scale{margin-bottom:5px}.leaflet-control-scale-line{border:2px solid #777;border-top:none;line-height:1.1;padding:2px 5px 1px;white-space:nowrap;-moz-box-sizing:border-box;box-sizing:border-box;background:rgba(255,255,255,.8);text-shadow:1px 1px #fff}.leaflet-control-scale-line:not(:first-child){border-top:2px solid #777;border-bottom:none;margin-top:-2px}.leaflet-control-scale-line:not(:first-child):not(:last-child){border-bottom:2px solid #777}.leaflet-touch .leaflet-bar,.leaflet-touch .leaflet-control-attribution,.leaflet-touch .leaflet-control-layers{box-shadow:none}.leaflet-touch .leaflet-bar,.leaflet-touch .leaflet-control-layers{border:2px solid rgba(0,0,0,.2);background-clip:padding-box}.leaflet-popup{position:absolute;text-align:center;margin-bottom:20px}.leaflet-popup-content-wrapper{padding:1px;text-align:left;border-radius:12px}.leaflet-popup-content{margin:13px 24px 13px 20px;line-height:1.3;font-size:13px;font-size:1.08333em;min-height:1px}.leaflet-popup-content p{margin:17px 0;margin:1.3em 0}.leaflet-popup-tip-container{width:40px;height:20px;position:absolute;left:50%;margin-top:-1px;margin-left:-20px;overflow:hidden;pointer-events:none}.leaflet-popup-tip{width:17px;height:17px;padding:1px;margin:-10px auto 0;pointer-events:auto;-webkit-transform:rotate(45deg);-moz-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg)}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#fff;color:#333;box-shadow:0 3px 14px rgba(0,0,0,.4)}.leaflet-container a.leaflet-popup-close-button{position:absolute;top:0;right:0;border:none;text-align:center;width:24px;height:24px;font:16px/24px Tahoma,Verdana,sans-serif;color:#757575;text-decoration:none;background:0 0}.leaflet-container a.leaflet-popup-close-button:focus,.leaflet-container a.leaflet-popup-close-button:hover{color:#585858}.leaflet-popup-scrolled{overflow:auto}.leaflet-oldie .leaflet-popup-content-wrapper{-ms-zoom:1}.leaflet-oldie .leaflet-popup-tip{width:24px;margin:0 auto}.leaflet-oldie .leaflet-control-layers,.leaflet-oldie .leaflet-control-zoom,.leaflet-oldie .leaflet-popup-content-wrapper,.leaflet-oldie .leaflet-popup-tip{border:1px solid #999}.leaflet-div-icon{background:#fff;border:1px solid #666}.leaflet-tooltip{position:absolute;padding:6px;background-color:#fff;border:1px solid #fff;border-radius:3px;color:#222;white-space:nowrap;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}.leaflet-tooltip.leaflet-interactive{cursor:pointer;pointer-events:auto}.leaflet-tooltip-bottom:before,.leaflet-tooltip-left:before,.leaflet-tooltip-right:before,.leaflet-tooltip-top:before{position:absolute;pointer-events:none;border:6px solid transparent;background:0 0;content:""}.leaflet-tooltip-bottom{margin-top:6px}.leaflet-tooltip-top{margin-top:-6px}.leaflet-tooltip-bottom:before,.leaflet-tooltip-top:before{left:50%;margin-left:-6px}.leaflet-tooltip-top:before{bottom:0;margin-bottom:-12px;border-top-color:#fff}.leaflet-tooltip-bottom:before{top:0;margin-top:-12px;margin-left:-6px;border-bottom-color:#fff}.leaflet-tooltip-left{margin-left:-6px}.leaflet-tooltip-right{margin-left:6px}.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{top:50%;margin-top:-6px}.leaflet-tooltip-left:before{right:0;margin-right:-12px;border-left-color:#fff}.leaflet-tooltip-right:before{left:0;margin-left:-12px;border-right-color:#fff}@media print{.leaflet-control{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style>
+<style>
+/* VOICE: a road-trip field guide for three friends: plain, practical; only what the group itself saved.
+   IDEA: a winter road atlas: real route map up top, a street map per city with numbered pins, a ledger of reels to vote on.
+   PICTURE: the Leaflet region map with the driven route; city street maps tied to the cards.
+   COLOUR and TYPE: snow white + maple red band + ice blue; Overpass (highway signage) throughout.
+   LAYOUT: header with map, plan strip, sticky filters, city sections (map, then cards), gaps shown as gaps, practical notes. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#0f1418);--ink:light-dark(#15181d,#e9edf0);--mut:light-dark(#5d6670,#9aa6b0);--line:light-dark(#dfe2e4,#26313a);--card:light-dark(#fff,#151c22);--red:light-dark(#c8102e,#ff5a6e);--ice:light-dark(#2f6d8f,#7cc0e3);--band:light-dark(#c8102e,#7d0f20);--land:light-dark(#f2efe9,#1a2026);
+--food:#d2541c;--bar:#7a3fb0;--see:#2f6d8f;--out:#18806b;--shop:#a07400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 6px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 4px;font-weight:800}
+h3{font-size:19px;margin:0;line-height:1.25}
+p{margin:.4em 0}a{color:var(--ice)}
+.top{background:var(--band);color:#fff}
+.top .sub{opacity:.92;max-width:62ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.map{height:440px;border-radius:14px;overflow:hidden;background:var(--land);border:1px solid var(--line)}
+.top .map{height:400px;border:0}
+.leaflet-container{background:var(--land);font:inherit}
+.dark-tiles .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9)}
+.leaflet-control-attribution{font-size:11px}
+.pin{width:28px;height:28px;border-radius:50%;color:#fff;display:grid;place-items:center;font:800 13px Overpass,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px #0006}
+.pin.hl{transform:scale(1.35);box-shadow:0 0 0 4px var(--ice)}
+.city-dot{width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid #c8102e}
+.clbl{font:800 14px Overpass,sans-serif;color:#15181d;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff}
+.clbl,.leg{width:max-content}
+.leg{font:600 12px Overpass,sans-serif;background:#fff;color:#15181d;border-radius:6px;padding:1px 6px;white-space:nowrap;box-shadow:0 1px 3px #0004}
+.plan{border-top:1px solid var(--line)}
+.day{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.day b{font-size:17px;white-space:nowrap}.day .d{color:var(--mut);font-size:15px}
+@media(max-width:600px){.day{grid-template-columns:1fr;gap:2px}}
+.bar{position:sticky;top:0;z-index:1000;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip,.vb,select,input,.btn{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input{border-radius:10px;cursor:text;flex:1 1 180px}
+:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+.status{font-size:14px;color:var(--mut);margin-left:auto}
+.city{border-top:6px solid var(--line)}
+.chead{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:6px}
+.chead .when{color:var(--mut)}
+.lead{color:var(--mut);margin:0 0 16px;max-width:75ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;scroll-margin-top:90px}
+.card.hl{box-shadow:0 0 0 3px var(--ice)}
+.card.skip{opacity:.55}
+.ch{display:flex;gap:10px;align-items:flex-start}
+.num{flex:none;width:28px;height:28px;border-radius:50%;color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800}
+.meta{font-size:13px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;border-radius:6px;padding:1px 8px;background:light-dark(#eef1f3,#1e2830)}
+.tag.warn{background:light-dark(#fde8e4,#3a1d1a);color:light-dark(#8a1f10,#ffb4a6)}
+.tips{font-size:15px;color:var(--mut)}
+.prio{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}
+.pill{font-weight:800;border-radius:999px;padding:2px 10px;font-size:13px;color:#fff;white-space:nowrap}
+.p3{background:var(--red)}.p2{background:var(--ice)}.p1{background:#7d8790}.p0{background:light-dark(#c4c9cd,#3a444c);color:var(--ink)}.pn{background:none;border:1px dashed var(--mut);color:var(--mut)}
+.votes{display:flex;gap:6px;flex-wrap:wrap}
+.vb{border-radius:10px;padding:6px 10px;font-size:14px}
+.vb[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.who{font-size:13px;color:var(--mut)}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:auto;align-items:center}
+.linkbtn{background:none;border:0;color:var(--ice);font:inherit;font-size:14px;padding:0;cursor:pointer;text-decoration:underline}
+.gap{border:2px dashed var(--line);border-radius:14px;padding:18px 20px;color:var(--mut)}
+.gap b{color:var(--ink)}
+.opt{background:light-dark(#eef5f9,#122029)}
+.prac{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px 28px}
+.prac div{border-top:2px solid var(--ink);padding-top:8px}
+.foot{color:var(--mut);font-size:14px}
+.empty{color:var(--mut);padding:10px 0}
+.pop b{display:block;font-size:15px}.pop .linkbtn{margin-top:4px}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap hero">
+  <div>
+    <h1>Canada winter road trip</h1>
+    <p class="sub">Dec 18–29 · Louisville → Ann Arbor → Toronto → Montreal, back through Ottawa, Toronto and Ann Arbor. Every place here comes from a reel one of you saved or from your planning doc. Vote <b>Must / Want / Maybe / Skip</b> on each.</p>
+    <p class="sub" style="font-size:14px">Nothing is booked. Where you haven't saved anything yet, the guide leaves a gap for you to fill.</p>
+  </div>
+  <div class="map" id="regionMap" aria-label="Map of the route from Louisville to Montreal and back"></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>The rough plan</h2>
+  <p class="meta" style="margin-bottom:12px">Your draft and the decisions so far. Drive figures are from the OSRM router, without stops or snow.</p>
+  <div class="plan" id="plan"></div>
+</div></section>
+
+<nav class="bar" aria-label="Filters"><div class="wrap">
+  <select id="fCity" aria-label="City"></select>
+  <button class="chip" data-cat="food" aria-pressed="false">Food</button>
+  <button class="chip" data-cat="bar" aria-pressed="false">Bars</button>
+  <button class="chip" data-cat="see" aria-pressed="false">Sights</button>
+  <button class="chip" data-cat="out" aria-pressed="false">Outdoors</button>
+  <button class="chip" data-cat="shop" aria-pressed="false">Shops</button>
+  <select id="fPrio" aria-label="Priority"><option value="">Any priority</option><option value="3">Must only</option><option value="2">Want and up</option><option value="1">Hide skips</option><option value="mine">I haven't voted</option></select>
+  <input id="q" type="search" placeholder="Search places, tips…" aria-label="Search">
+  <span class="status" id="status">Loading votes…</span>
+</div></nav>
+
+<main id="cities"></main>
+
+<section class="band" id="practical"><div class="wrap">
+  <h2>Practical</h2>
+  <div class="prac">
+    <div><h3>Border</h3><p>Passport (or passport card / enhanced licence) for all three. Car registration and insurance card in the glovebox; a rental contract must allow Canada. Never carry cannabis across, either way.</p></div>
+    <div><h3>Drinking age</h3><p>19 in Ontario, 18 in Quebec. Carry the passport at night; some bars won't take US licences.</p></div>
+    <div><h3>Driving rules</h3><p>km/h and litres. No right turn on red anywhere on the island of Montreal. Highway 407 around Toronto bills tolls by plate. Quebec road signs are in French.</p></div>
+    <div><h3>Christmas closures</h3><p>Many places close the evening of Dec 24 and on Dec 25; Dec 26 is Boxing Day. Check hours for anything you pick for those days.</p></div>
+    <div><h3>Money</h3><p>Cards work almost everywhere; Drogheria Fine is cash or debit only. The Spectra Eats deals need the free app ticket first.</p></div>
+  </div>
+  <p class="foot" style="margin-top:22px">Places: 34 reels from the group chat and the shared “canada” collection, each transcribed and its on-screen text read; names hidden in a video come from its frames or comments. Hours and dates marked “check” come from the reels or venue pages and can change. Maps © OpenStreetMap contributors; route by OSRM.</p>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+{
+const CATS={food:'Food',bar:'Bar',see:'Sight',out:'Outdoors',shop:'Shop'};
+const PL=['Skip','Maybe','Want','Must'];
+const CITIES=[
+ {id:'to',name:'Toronto',when:'Dec 19–21 (2 nights) · back Dec 27 for 1 night',note:'The cards marked “From your doc” are your doc’s Food, Museum/Gallery and Club lists. Your doc also lists: roam downtown, chill bars, Brampton, Chinatown, other…, and “whatever we missed” on the 27th.'},
+ {id:'ot',name:'Ottawa',when:'Dec 27 · a stop on the drive back',gap:'No reels saved for Ottawa. Your draft: roam downtown, eat lunch.'},
+ {id:'mt',name:'Montreal',when:'Dec 23–27 (4 nights) · Christmas here',map:1,note:'Your draft also lists: tavern (French bar), café, Christmas decor, hike/outdoor, lunch.'},
+ {id:'dt',name:'Day trips from Montreal',when:'Dec 25 skating is the plan',map:1,view:[[45.2,-74.2],[47.2,-70.6]],note:'Natural ice and mountain trails: check conditions the day before.'},
+ {id:'qc',name:'Quebec City',when:'crossed out in your draft',map:1,note:'Kept here only so every reel has a card. About 3 h past Montreal.',opt:1}
+];
+const P=[
+// Toronto (from the chat)
+{id:'to14',c:'to',k:'bar',n:'The Toronto chart (joke post)',a:'Shared in the chat',w:'A comedian’s crude joke chart. Its labels are real Toronto places: Sneaky Dee’s, Cherry’s High Dive, Libertine, Get Well, Bar Bowie, Lakeview, 416 Snack Bar, 222, Bisha, High Park, Bar Banane, Bar Raval, Bar Isabel, Soho House, Dina’s, Aera, 915, Paddock, Ronnie’s, Bovine, City Pool, Comfort Zone, Crews & Tangos, Houndstooth, Three Dollar Bill, Trinity Bellwoods, Othership, Altea, Shangri-La, Man of Kent, Cabana, Oasis Aqualounge.',ig:['DfeMpNPR-Lz']},
+// Toronto (from the planning doc)
+{id:'g1',c:'to',k:'food',n:'Yonge Street',w:'Listed under Food in your doc.',doc:1},
+{id:'g2',c:'to',k:'food',n:'Mabu Generation',w:'Victoria’s favourites.',doc:1},
+{id:'g3',c:'to',k:'food',n:'Bloom Cafe',w:'Victoria’s favourite café.',doc:1},
+{id:'g4',c:'to',k:'food',n:'Souper Hot Pot',w:'Malatang.',doc:1},
+{id:'g5',c:'to',k:'food',n:'Gyubee Japanese Grill (Bloor)',w:'Japanese BBQ buffet.',doc:1},
+{id:'g6',c:'to',k:'food',n:'Koh Lipe Thai Kitchen',w:'Thai.',doc:1},
+{id:'g7',c:'to',k:'see',n:'AGO (Art Gallery of Ontario)',q:'Art Gallery of Ontario',w:'Listed under Museum/Gallery.',doc:1},
+{id:'g8',c:'to',k:'see',n:'ROM (Royal Ontario Museum)',q:'Royal Ontario Museum',w:'Listed under Museum/Gallery.',doc:1},
+{id:'g9',c:'to',k:'see',n:'Distillery District Market',w:'On the plan for Dec 20.',doc:1},
+{id:'g10',c:'to',k:'bar',n:'AMPM',w:'Listed under Club.',doc:1},
+// Montreal food
+{id:'m0',c:'mt',k:'food',n:'Montreal Poutine',a:'Old Montreal',w:'Smoked-meat and caramelised-onion poutine; the onion one won.',ig:['DgVv90YPCnz'],ll:[45.5085,-73.5540]},
+{id:'m1',c:'mt',k:'food',n:'Pizza Frankies',a:'Lachine (far west)',w:'“Most hyped pizza in MTL”. Pepperoni-cup hot-honey stracciatella slice was the star; cacio e pepe was weaker.',ig:['DgOPhPmhVVN'],ll:[45.4410,-73.6720]},
+{id:'m2',c:'mt',k:'food',n:'Mont Everest Masala',a:'Plateau · 1999 Mont-Royal E',w:'8-course Indian feast for $25 pp; charcoal tandoori was the highlight. They ask your spice level.',t:'The $25 price needs a free ticket in the Spectra Eats app first.',f:['app'],ig:['DfAvkRySF5_'],ll:[45.5355,-73.5745]},
+{id:'m4',c:'mt',k:'food',n:'Mange Dans Mon Hood',a:'Villeray · 1380 Jean-Talon E',w:'Time Out’s #5 smash burger in the world. The “Happy Ending” is both burgers in one.',t:'Basement retro diner.',ig:['DfiUYB6RUD9'],ll:[45.5415,-73.6070]},
+{id:'m5',c:'mt',k:'food',n:'La Catrina',a:'Old Montreal · 119 de la Commune W',w:'All-you-can-eat tacos $33 with soup: quesabirria, al pastor, fish, chicken, veggie.',t:'AYCE is Thursdays only. Dec 24 is a Thursday: check holiday hours.',f:['check'],ig:['DffZrDChEYJ'],ll:[45.5020,-73.5555]},
+{id:'m6',c:'mt',k:'food',n:'Popura Sushi',a:'Saint-Léonard · 9468 Lacordaire',w:'New all-you-can-eat sushi; the reel says the hot food (beef skewers, wok) is good too.',ig:['DdXMNSHPpq8'],ll:[45.5960,-73.5880]},
+{id:'m9',c:'mt',k:'food',n:'Neo Nakagin',a:'Mile End · 160 St-Viateur E',w:'Cyberpunk izakaya: duck hearts, sweet-soy wings, Sapporo spicy curry.',ig:['DcmSMfhRwIQ'],ll:[45.5245,-73.5960]},
+{id:'m11',c:'mt',k:'food',n:'Café Mondello',a:'Villeray · 7536 St-Hubert',w:'$3 NY slices and $10 whole pizzas.',t:'The deal is Mon/Tue only and needs the Spectra app; you’re in Montreal Wed–Sat.',f:['app'],ig:['Dc9GqGaO7_m'],ll:[45.5420,-73.6200]},
+{id:'m14',c:'mt',k:'food',n:'Drogheria Fine',a:'Mile End',w:'One thing on the menu: $5 gnocchi in nonna’s tomato sauce ($6 with cheese).',t:'Takeout window, cash or debit only.',f:['cash'],ig:['DePwGrTJ80-'],ll:[45.5229,-73.5951]},
+// Montreal bars
+{id:'m3',c:'mt',k:'bar',n:'Cocktail bar list',a:'Old Montreal & downtown',w:'Big in Japan Bar (dark, moody; Tue–Sun 5 pm–3 am) · Le Velvet (Old Mtl; Wed–Sat 7 pm–2 am) · Lovebird · Sora45 (city views, live jazz Tue, no reservations) · Bar George (mansion hotel) · Marcus (Four Seasons).',ig:['DfyYYvQRayX'],ll:[45.5140,-73.5720]},
+{id:'m8',c:'mt',k:'bar',n:'Sample (vinyl listening bar)',a:'Old Montreal · 101 de la Commune W',w:'Hi-fi vinyl bar in a red basement under the Arcadia hotel.',t:'Listed ~5 pm–midnight, 1 am Fri/Sat.',ig:['Dd2TtS6OV4o'],ll:[45.5018,-73.5560]},
+{id:'m10',c:'mt',k:'bar',n:'Lovebird',a:'Old Montreal',w:'Speakeasy with live music most nights: from Place-d’Armes, past Notre-Dame Basilica, dark alley, black door, then green door.',ig:['Df8UOrAPVU-'],ll:[45.5040,-73.5570]},
+{id:'m12',c:'mt',k:'bar',n:'Secrets Bar (Christmas bar)',a:'Old Port',w:'Fully Christmas-decorated underground bar.',t:'From Champ-de-Mars metro. At the door ask “Can you show me the secret?”, downstairs, blue door.',ig:['DfTYAWeN8XC'],ll:[45.5075,-73.5530]},
+{id:'m17',c:'mt',k:'bar',n:'The Coldroom',a:'Old Montreal · St-Vincent & St-Amable',w:'Speakeasy in an old cold-storage cellar. #followtheduck: black door with a duck, ring the bell, down the stairs past the fridge.',ig:['DdulXufOo8b'],ll:[45.5078,-73.5535]},
+{id:'m15a',c:'mt',k:'bar',n:'Milky Way Cocktail Bar',a:'Pointe-Saint-Charles',w:'Up neon stairs to a tropical skylight lounge (entrance inside Fugazzi pizzeria).',ig:['DfH9AzVxwqS'],ll:[45.4835,-73.5600]},
+{id:'m15b',c:'mt',k:'bar',n:'Mona Loa',a:'Montreal',w:'Underground volcanic-cave speakeasy; live music, DJs, Japanese-Hawaiian food.',ig:['DfH9AzVxwqS'],ll:[45.5000,-73.5720]},
+{id:'mx3',c:'mt',k:'bar',n:'The 404-bar crawl',a:'All of Montreal',w:'A joke reel: every bar in Montreal, 242 km. “400 drinks one night think we can do it.”',ig:['DgOXtjTqfVO']},
+// Montreal sights & outdoors & shops
+{id:'m13',c:'mt',k:'see',n:'Grand Marché de Noël',a:'Place des Festivals',w:'Free European-style Christmas market: chalets, poutine, live music.',t:'Nov 13 – Jan 3. Wed–Fri 3–10 pm, Sat 11 am–10 pm; check Dec 24–25.',f:['check'],ig:['DfvPDuwgSIh'],ll:[45.5085,-73.5665]},
+{id:'m16',c:'mt',k:'see',n:'MMFA: Chiharu Shiota, The Soul Trembles',a:'Golden Square Mile',w:'Huge thread installations.',t:'Runs to Feb 14, 2027. Free for 25 and under.',f:['u25'],ig:['Dfc5wJstGS5'],ll:[45.4986,-73.5794]},
+{id:'m18',c:'mt',k:'see',n:'Pointe-à-Callière: the buried river',a:'Old Montreal',w:'Walk through the 1830s stone sewer built over the Little Saint-Pierre River.',ig:['Df46EDDxCzC'],ll:[45.5025,-73.5543]},
+{id:'m15c',c:'mt',k:'see',n:'Habitat 67',a:'Cité du Havre',w:'354 stacked concrete cubes.',ig:['DfH9AzVxwqS'],ll:[45.4996,-73.5435]},
+{id:'n4',c:'mt',k:'see',n:'Square Saint-Louis',a:'Plateau',w:'Colourful 1880s Victorian rowhouses around a fountain.',ig:['DfpprQou8L3'],ll:[45.5170,-73.5690]},
+{id:'n5',c:'mt',k:'see',n:'Grande Bibliothèque',a:'Quartier Latin',w:'Big, beautiful public library with a floating staircase.',ig:['DfzzHPouDPm'],ll:[45.5153,-73.5620]},
+{id:'n8',c:'mt',k:'see',n:'Saint Joseph’s Oratory hidden garden',a:'Côte-des-Neiges',w:'Climb the Oratory steps, turn around, take the side stairs up, go left: a quiet garden behind the basilica.',ig:['DdUrKi7h-Zl'],ll:[45.4925,-73.6180]},
+{id:'n3',c:'mt',k:'out',n:'Parc Jean-Drapeau (night views)',a:'Île Sainte-Hélène',w:'Skyline across the river after sunset.',ig:['De-4MEbgxDJ'],ll:[45.5130,-73.5330]},
+{id:'m15d',c:'mt',k:'out',n:'Bota Bota (spa on a ferry)',a:'Old Port',w:'Nordic spa on a docked boat; the reel says go at night for the skyline.',ig:['DfH9AzVxwqS'],ll:[45.5000,-73.5520]},
+{id:'n9',c:'mt',k:'out',n:'Sheep in Parc Maisonneuve',a:'Near Pie-IX metro',w:'Free park with grazing sheep (Biquette à Montréal).',t:'Summer only (about May–Sept): no sheep in December.',ig:['DeADOt4ufwk'],ll:[45.5600,-73.5580]},
+{id:'n6',c:'mt',k:'shop',n:'Notre Dame Vintage',a:'Saint-Henri',w:'Ten rooms, ten vibes, plus an underground floor.',ig:['DdzosN_OK_u'],ll:[45.4780,-73.5830]},
+{id:'n7',c:'mt',k:'shop',n:'Friperie L’irisée',a:'Montreal',w:'Small community thrift store with unique finds.',ig:['Deu2ex7OoVG'],ll:[45.5340,-73.5800]},
+// Day trips
+{id:'d1',c:'dt',k:'out',n:'Domaine Enchanteur: 15 km forest skating',a:'Mauricie · ~2.4 h from Montreal',w:'Skate a 15 km trail through pine forest and feed farm animals along the way. Rentals and sharpening on site.',t:'Natural ice; usually opens around Dec 20. Past seasons ~C$27, 9 am–9/10 pm. Check Dec 25 hours and ice.',f:['check'],ig:['Df2ELq-xif4'],ll:[46.5800,-72.9300]},
+{id:'d2',c:'dt',k:'out',n:'Spa Le Finlandais',a:'Rosemère · 25 min north',w:'The “best spa in Montreal” reel: outdoor pools lit up at night. The creator hid the name; the comments give it.',t:'Commenters say it’s actually in Rosemère and can be crowded and loud.',ig:['Dd_aTGGxgi8'],ll:[45.6370,-73.7900]},
+{id:'d3',c:'dt',k:'out',n:'Mont Gosford winter hike',a:'Eastern Townships · ~3.8 h',w:'Saved twice. ~15 km round trip, 656 m climb, rated difficult.',t:'Park fee at the entrance; crampons needed, snowshoes advised; no cell signal. A full day.',f:['check'],ig:['Dfkc9_FAHDg','DfVy13VxAZc'],ll:[45.3130,-70.8700]},
+// Quebec City
+{id:'q1',c:'qc',k:'see',n:'Old Quebec at Christmas: photo spots',a:'Old Quebec',w:'Rue Sous-le-Fort, Place Royale, Terrasse Saint-Denis, Rue du Petit-Champlain, and Rue du Marché-Champlain & Dalhousie for the Château Frontenac view. By day and after dark.',ig:['DgWE4pRBy2y'],ll:[46.8120,-71.2030]},
+{id:'q2',c:'qc',k:'see',n:'German Christmas Market',a:'Old Quebec',w:'One of the photo spots in the same reel.',t:'Check whether it’s still open Dec 26.',f:['check'],ig:['DgWE4pRBy2y'],ll:[46.8135,-71.2080]},
+{id:'q3',c:'dt',k:'out',n:'Chutes Jean-Larose',a:'35 min past Quebec City (crossed out)',w:'Waterfall hike: may be flowing or fully frozen.',t:'The stairs down get slippery: spikes help.',ig:['De9QUJtqhcS'],ll:[47.0630,-70.9170]}
+];
+const DAYS=[
+ ['Fri Dec 18','Louisville → Ann Arbor','6:30 h drive. Night at your friend’s.'],
+ ['Sat Dec 19','Ann Arbor → Toronto','4:30 h drive, aim for lunch (2 pm). Check in, roam downtown, bars (chill).'],
+ ['Sun Dec 20','Toronto','Museums, Brampton, Chinatown, Distillery District Market, other…'],
+ ['Mon Dec 21','Toronto → Montreal','Leave after brunch, 5:30 h drive.'],
+ ['Tue–Wed Dec 22–23','Not in the doc yet','You leave Toronto on the 21st, but the doc starts Montreal on the 23rd (and lists the drive under the 24th).'],
+ ['Thu Dec 24','Montreal · Christmas Eve','Your doc: check in, tavern (French bar). La Catrina’s AYCE is Thursdays.'],
+ ['Fri Dec 25','Montreal · Christmas Day','Domaine Enchanteur skating day trip.'],
+ ['Sat Dec 26','Montreal','Café, Christmas decor, hike/outdoor.'],
+ ['Sun Dec 27','Montreal → Ottawa → Toronto','Hike/outdoor and lunch, 2 h to Ottawa: roam downtown, eat lunch. 4:30 h on to Toronto: whatever you missed.'],
+ ['Mon Dec 28','Toronto → Ann Arbor','4:30 h drive. Night at your friend’s.'],
+ ['Tue Dec 29','Ann Arbor → Louisville','6:30 h drive home.']
+];
+const TOWNS=[['Louisville',38.25,-85.76],['Ann Arbor',42.28,-83.74],['Toronto',43.65,-79.38],['Ottawa',45.42,-75.70],['Montreal',45.50,-73.57],['Quebec City',46.81,-71.21]];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dark=()=>{const t=document.documentElement.dataset.theme;return t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)};
+let myId='me',votes={},names={},db=null,filt={city:'',cats:new Set(),prio:'',q:''};
+try{votes.me=JSON.parse(localStorage.getItem('cw-votes')||'{}')}catch(e){votes.me={}}
+
+$('#plan').innerHTML=DAYS.map(d=>`<div class="day"><div><b>${d[0]}</b></div><div><b>${d[1]}</b><div class="d">${d[2]}</div></div></div>`).join('');
+$('#fCity').innerHTML='<option value="">All cities</option>'+CITIES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('');
+$('#cities').innerHTML=CITIES.map(c=>`<section class="band city${c.opt?' opt':''}" id="${c.id}"><div class="wrap">
+ <div class="chead"><h2>${esc(c.name)}</h2><span class="when">${esc(c.when)}</span></div>
+ ${c.note?`<p class="lead">${esc(c.note)}</p>`:''}
+ ${c.gap?`<div class="gap"><b>Gap to fill.</b> ${esc(c.gap)}</div>`:''}
+ ${c.map?`<div class="map" id="map-${c.id}" aria-label="Map of ${esc(c.name)}"></div>`:''}
+ <div class="cards" id="cards-${c.id}"></div></div></section>`).join('');
+
+const voterIds=()=>Object.keys(votes).filter(k=>Object.keys(votes[k]||{}).length);
+function group(p){const vs=voterIds().map(k=>votes[k][p.id]).filter(v=>v!==undefined);
+ if(!vs.length) return {s:-1,n:0};
+ const a=vs.reduce((x,y)=>x+y,0)/vs.length;return {s:a>=2.5?3:a>=1.5?2:a>=0.75?1:0,n:vs.length};}
+function visible(p){const g=group(p);
+ if(filt.city&&p.c!==filt.city) return false;
+ if(filt.cats.size&&!filt.cats.has(p.k)) return false;
+ if(filt.prio==='mine'){if(votes[myId]&&votes[myId][p.id]!==undefined) return false}
+ else if(filt.prio==='1'){if(g.s===0) return false}
+ else if(filt.prio&&g.s<+filt.prio) return false;
+ if(filt.q){const t=(p.n+' '+(p.a||'')+' '+p.w+' '+(p.t||'')).toLowerCase();if(!t.includes(filt.q)) return false}
+ return true;}
+const FL={check:['Check hours/dates','warn'],app:['Needs Spectra app',''],cash:['Cash/debit only',''],u25:['Free under 25','']};
+const order=list=>[...list].sort((a,b)=>group(b).s-group(a).s);
+function card(p,i){const g=group(p),mine=votes[myId]?.[p.id];
+ const others=voterIds().filter(k=>k!==myId&&votes[k][p.id]!==undefined).map(k=>`${esc(names[k]||'Someone')}: ${PL[votes[k][p.id]]}`).join(' · ');
+ const gm=p.ll?`https://www.google.com/maps/search/?api=1&query=${p.ll[0]},${p.ll[1]}`:(p.doc?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.q||p.n.replace(/\s*\(.*\)$/,'')+' Toronto')}`:'');
+ return `<article class="card${g.s===0?' skip':''}" id="c-${p.id}">
+ <div class="ch"><span class="num" style="background:var(--${p.k})">${i+1}</span><div><h3>${esc(p.n)}</h3><div class="meta">${CATS[p.k]}${p.a?' · '+esc(p.a):''}</div></div></div>
+ <p>${esc(p.w)}</p>${p.t?`<p class="tips">${esc(p.t)}</p>`:''}
+ ${(p.f||[]).length?`<div class="tags">${p.f.map(f=>`<span class="tag ${FL[f][1]}">${FL[f][0]}</span>`).join('')}</div>`:''}
+ <div class="prio">${g.n?`<span class="pill p${g.s}">${PL[g.s]}</span><span class="who">group · ${g.n} vote${g.n>1?'s':''}</span>`:'<span class="pill pn">No votes yet</span>'}</div>
+ <div class="votes" role="group" aria-label="Your vote for ${esc(p.n)}">${[3,2,1,0].map(v=>`<button class="vb" data-id="${p.id}" data-v="${v}" aria-pressed="${mine===v}">${PL[v]}</button>`).join('')}</div>
+ ${others?`<div class="who">${others}</div>`:''}
+ <div class="links">${p.ll&&MAPS[p.c]?`<button class="linkbtn" data-show="${p.id}">Show on map</button>`:''}${gm?`<a href="${gm}" target="_blank" rel="noopener">Google Maps</a>`:''}${(p.ig||[]).map((c,j)=>`<a href="https://www.instagram.com/p/${c}/" target="_blank" rel="noopener">Reel${p.ig.length>1?' '+(j+1):''}</a>`).join('')}${p.doc?'<span class="meta">From your doc</span>':''}</div></article>`;}
+
+// ---------- maps ----------
+// Basemap: OpenStreetMap's standard tiles (no key; dark mode inverts them in CSS). The driving route comes from route.json (tools/build_route.py).
+const MAPS={},PINS={};let ROUTE=null;
+const routeStyle=f=>{const leg=f.properties.leg;return {color:'#c8102e',weight:leg==='main'?5:4,dashArray:leg==='main'?null:(leg==='back'?'10 8':'2 8'),opacity:.95}};
+const loadRoute=()=>ROUTE||(ROUTE=fetch('route.json').then(r=>{if(!r.ok) throw new Error(r.status);return r.json()}));
+function pinIcon(p,i){return L.divIcon({className:'',html:`<div class="pin" id="pin-${p.id}" style="background:var(--${p.k})">${i+1}</div>`,iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-14]})}
+function drawPins(c){const m=MAPS[c.id];if(!m) return;
+ PINS[c.id]?.remove();const g=L.layerGroup().addTo(m);PINS[c.id]=g;
+ const list=order(P.filter(p=>p.c===c.id&&visible(p)));
+ list.forEach((p,i)=>{if(!p.ll) return;
+  L.marker(p.ll,{icon:pinIcon(p,i),title:p.n,riseOnHover:true}).bindPopup(`<div class="pop"><b>${i+1}. ${esc(p.n)}</b>${esc(p.a||'')}<br><button class="linkbtn" data-jump="${p.id}">Jump to card</button></div>`).addTo(g)});}
+function mkMap(el,bounds){const m=L.map(el,{zoomSnap:.25,scrollWheelZoom:false});m.fitBounds(bounds);
+ m.attributionControl.setPrefix(false);
+ if(dark()) el.classList.add('dark-tiles');
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · route: OSRM'}).addTo(m);
+ m.on('click focus',()=>m.scrollWheelZoom.enable());m.on('mouseout blur',()=>m.scrollWheelZoom.disable());return m}
+function townLayer(m){for(const t of TOWNS){L.marker([t[1],t[2]],{icon:L.divIcon({className:'',html:'<div class="city-dot"></div>',iconSize:[14,14],iconAnchor:[7,7]}),interactive:false,keyboard:false}).addTo(m);
+ L.marker([t[1],t[2]],{icon:L.divIcon({className:'',html:`<div class="clbl">${t[0]}</div>`,iconSize:[0,0],iconAnchor:[t[0]==='Quebec City'?-10:-12,t[0]==='Montreal'?-6:20]}),interactive:false,keyboard:false}).addTo(m)}}
+async function routeLayer(m,legs){let fc;try{fc=await loadRoute()}catch(e){console.error(e);return}
+ L.geoJSON(fc,{style:routeStyle,interactive:false}).addTo(m);
+ if(!legs) return;
+ // [route leg, index within it, from town, to town, label anchor]
+ const LBL=[['main',0,0,1,[70,-2]],['main',1,1,2,[-8,-12]],['main',2,2,4,[-50,-32]],['back',0,4,3,[30,34]],['back',1,3,2,[-4,-22]]];
+ for(const [leg,i,ai,bi,anc] of LBL){const f=fc.features.find(x=>x.properties.leg===leg),l=f&&f.properties.legs[i];if(!l) continue;const a=TOWNS[ai],b=TOWNS[bi];
+  L.marker([(a[1]+b[1])/2,(a[2]+b[2])/2],{icon:L.divIcon({className:'',html:`<div class="leg">${l.km} km · ${l.h} h</div>`,iconSize:[0,0],iconAnchor:anc}),interactive:false,keyboard:false}).addTo(m)}}
+function initCityMap(c){const el=document.getElementById('map-'+c.id);
+ const pts=P.filter(p=>p.c===c.id&&p.ll).map(p=>p.ll);
+ const b=c.view?L.latLngBounds(c.view):c.id==='mt'?L.latLngBounds([[45.493,-73.60],[45.528,-73.545]]):L.latLngBounds(pts).pad(.15);
+ const m=mkMap(el,b);MAPS[c.id]=m;
+ if(c.view){routeLayer(m,false);townLayer(m)}
+ drawPins(c);}
+function initRegion(){const m=mkMap($('#regionMap'),[[38.0,-86.3],[47.2,-70.6]]);
+ routeLayer(m,true);townLayer(m);
+ P.filter(p=>p.c==='dt').forEach(p=>L.circleMarker(p.ll,{radius:6,color:'#fff',weight:2,fillColor:'#18806b',fillOpacity:1}).bindTooltip(p.n.split(':')[0]).addTo(m));}
+
+// ---------- render ----------
+function render(){for(const c of CITIES){const sec=document.getElementById(c.id);
+  if(filt.city&&filt.city!==c.id){sec.hidden=true;continue} sec.hidden=false;
+  const list=order(P.filter(p=>p.c===c.id&&visible(p)));
+  document.getElementById('cards-'+c.id).innerHTML=list.length?list.map(card).join(''):(P.some(p=>p.c===c.id)?'<p class="empty">Nothing here matches the filters.</p>':'');
+  drawPins(c);}}
+function setStatus(){const n=voterIds().length;$('#status').textContent=db?`Shared votes · ${n} voter${n===1?'':'s'}`:'Votes saved in this browser only';}
+function focusPin(id){const p=P.find(x=>x.id===id),m=MAPS[p.c];if(!m) return;
+ document.getElementById('map-'+p.c).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+ m.setView(p.ll,Math.max(m.getZoom(),15));PINS[p.c].eachLayer(l=>{if(l.options.title===p.n) l.openPopup()});}
+
+let pending=null,writing=false;
+async function save(){if(!db){try{localStorage.setItem('cw-votes',JSON.stringify(votes.me))}catch(e){}return}
+ if(writing){pending=1;return} writing=true;
+ try{await db.doc('votes/'+myId).set({v:votes[myId],t:Date.now()})}catch(e){$('#status').textContent='Couldn’t save your vote: you may need Editor access.'}
+ writing=false;if(pending){pending=null;save()}}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('.vb');if(b){const id=b.dataset.id,v=+b.dataset.v;votes[myId]=votes[myId]||{};
+  if(votes[myId][id]===v) delete votes[myId][id]; else votes[myId][id]=v;render();setStatus();save();return}
+ const ch=e.target.closest('.chip');if(ch){const k=ch.dataset.cat;filt.cats.has(k)?filt.cats.delete(k):filt.cats.add(k);ch.setAttribute('aria-pressed',filt.cats.has(k));render();return}
+ const s=e.target.closest('[data-show]');if(s){focusPin(s.dataset.show);return}
+ const j=e.target.closest('[data-jump]');if(j){const el=document.getElementById('c-'+j.dataset.jump);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),1600)}}
+});
+$('#fCity').addEventListener('change',e=>{filt.city=e.target.value;render()});
+$('#fPrio').addEventListener('change',e=>{filt.prio=e.target.value;render()});
+$('#q').addEventListener('input',e=>{filt.q=e.target.value.trim().toLowerCase();render()});
+render();setStatus();
+if(window.L){initRegion();CITIES.filter(c=>c.map).forEach(initCityMap);render()}
+else{for(const el of document.querySelectorAll('.map')) el.innerHTML='<p style="padding:16px">The map library didn’t load. Every card still has a Google Maps link.</p>'}
+
+(async()=>{
+ const timer=setTimeout(()=>{if(!db) setStatus()},10000);
+ try{
+  const [d,u]=await Promise.all([window.claude?.use?.('db')??null,window.claude?.use?.('user')??null]);
+  if(!d||!u){clearTimeout(timer);setStatus();return}
+  const id=await u.id();if(!id){clearTimeout(timer);setStatus();return}
+  db=d;const local=votes.me;delete votes.me;myId=id;votes[myId]=votes[myId]||{};
+  db.collection('votes').onSnapshot(async snap=>{
+   clearTimeout(timer);const next={};
+   for(const doc of snap.docs){const data=doc.data()||{};if(data.v&&typeof data.v==='object'){const clean={};for(const [k,v] of Object.entries(data.v)){if(P.some(p=>p.id===k)&&[0,1,2,3].includes(v)) clean[k]=v}next[doc.id]=clean}}
+   const mine=votes[myId];votes=next;if(!votes[myId]) votes[myId]=Object.keys(mine||{}).length?mine:(Object.keys(local||{}).length?local:{});
+   try{const ids=voterIds();const ps=await u.profiles(ids);for(const k of ids) names[k]=k===myId?'You':((ps&&ps[k]&&ps[k].name)||'Someone')}catch(e){}
+   render();setStatus();
+  },()=>{clearTimeout(timer);$('#status').textContent='Shared votes unavailable right now.'});
+ }catch(e){clearTimeout(timer);setStatus()}
+})();
+}
+</script>
+</body>
+</html>
